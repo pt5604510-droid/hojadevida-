@@ -1,0 +1,25 @@
+body{
+    background-color: #EFCFE3;
+margin: 0;
++padding: 0;
+
+
+}
+
+header{
+    background-color: #B3DEE2;
+padding: 15px;
+margin: 10px;
+border-radius: 10px;
+
+
+
+}
+
+main{
+    background-color: #ead7f2;
+height: 500px;
+padding: 15px;
+margin: 10px;
+
+}
